@@ -3,9 +3,9 @@ requires = ["setuptools>=75"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "terremotos-viz"
+name = "restless-earth"
 version = "0.1.0"
-description = "Diez años de terremotos en un informe interactivo"
+description = "An interactive report on ten years of earthquakes"
 requires-python = ">=3.12"
 dependencies = ["pandas>=2.2", "plotly>=6.0", "requests>=2.32"]
 
